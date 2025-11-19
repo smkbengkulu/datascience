@@ -1,2 +1,2 @@
 # datascience
-data-data tentang pendidikan 
+Silahkan digunakan data-data ini untuk kepentingan datascience
